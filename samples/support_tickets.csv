@@ -1,0 +1,193 @@
+ticket_id,text,label,channel
+TKT-0001,My payment was charged twice and I need a refund for the duplicate transaction. This is my first request for help.,Billing,Email
+TKT-0002,My payment was charged twice and I need a refund for the duplicate transaction. The issue happened again this morning.,Billing,Web form
+TKT-0003,My payment was charged twice and I need a refund for the duplicate transaction. I have already contacted support about this issue.,Billing,Chat
+TKT-0004,My payment was charged twice and I need a refund for the duplicate transaction. Please share the next steps and an estimated resolution time.,Billing,Helpdesk
+TKT-0005,The invoice total includes an unexpected subscription fee that I did not authorize. This is my first request for help.,Billing,Email
+TKT-0006,The invoice total includes an unexpected subscription fee that I did not authorize. The issue happened again this morning.,Billing,Web form
+TKT-0007,The invoice total includes an unexpected subscription fee that I did not authorize. I have already contacted support about this issue.,Billing,Chat
+TKT-0008,The invoice total includes an unexpected subscription fee that I did not authorize. Please share the next steps and an estimated resolution time.,Billing,Helpdesk
+TKT-0009,Please send a receipt for the annual subscription payment from last week. This is my first request for help.,Billing,Email
+TKT-0010,Please send a receipt for the annual subscription payment from last week. The issue happened again this morning.,Billing,Web form
+TKT-0011,Please send a receipt for the annual subscription payment from last week. I have already contacted support about this issue.,Billing,Chat
+TKT-0012,Please send a receipt for the annual subscription payment from last week. Please share the next steps and an estimated resolution time.,Billing,Helpdesk
+TKT-0013,I want to change the credit card used for monthly billing. This is my first request for help.,Billing,Email
+TKT-0014,I want to change the credit card used for monthly billing. The issue happened again this morning.,Billing,Web form
+TKT-0015,I want to change the credit card used for monthly billing. I have already contacted support about this issue.,Billing,Chat
+TKT-0016,I want to change the credit card used for monthly billing. Please share the next steps and an estimated resolution time.,Billing,Helpdesk
+TKT-0017,The promotional discount was not applied to my purchase invoice. This is my first request for help.,Billing,Email
+TKT-0018,The promotional discount was not applied to my purchase invoice. The issue happened again this morning.,Billing,Web form
+TKT-0019,The promotional discount was not applied to my purchase invoice. I have already contacted support about this issue.,Billing,Chat
+TKT-0020,The promotional discount was not applied to my purchase invoice. Please share the next steps and an estimated resolution time.,Billing,Helpdesk
+TKT-0021,I canceled my plan but another payment was taken from my bank account. This is my first request for help.,Billing,Email
+TKT-0022,I canceled my plan but another payment was taken from my bank account. The issue happened again this morning.,Billing,Web form
+TKT-0023,I canceled my plan but another payment was taken from my bank account. I have already contacted support about this issue.,Billing,Chat
+TKT-0024,I canceled my plan but another payment was taken from my bank account. Please share the next steps and an estimated resolution time.,Billing,Helpdesk
+TKT-0025,Please explain the extra service tax listed on my billing statement. This is my first request for help.,Billing,Email
+TKT-0026,Please explain the extra service tax listed on my billing statement. The issue happened again this morning.,Billing,Web form
+TKT-0027,Please explain the extra service tax listed on my billing statement. I have already contacted support about this issue.,Billing,Chat
+TKT-0028,Please explain the extra service tax listed on my billing statement. Please share the next steps and an estimated resolution time.,Billing,Helpdesk
+TKT-0029,My refund has not appeared in my bank account after the stated processing period. This is my first request for help.,Billing,Email
+TKT-0030,My refund has not appeared in my bank account after the stated processing period. The issue happened again this morning.,Billing,Web form
+TKT-0031,My refund has not appeared in my bank account after the stated processing period. I have already contacted support about this issue.,Billing,Chat
+TKT-0032,My refund has not appeared in my bank account after the stated processing period. Please share the next steps and an estimated resolution time.,Billing,Helpdesk
+TKT-0033,Can you update the company address on the tax invoice? This is my first request for help.,Billing,Email
+TKT-0034,Can you update the company address on the tax invoice? The issue happened again this morning.,Billing,Web form
+TKT-0035,Can you update the company address on the tax invoice? I have already contacted support about this issue.,Billing,Chat
+TKT-0036,Can you update the company address on the tax invoice? Please share the next steps and an estimated resolution time.,Billing,Helpdesk
+TKT-0037,I need to switch from annual billing to a monthly payment plan. This is my first request for help.,Billing,Email
+TKT-0038,I need to switch from annual billing to a monthly payment plan. The issue happened again this morning.,Billing,Web form
+TKT-0039,I need to switch from annual billing to a monthly payment plan. I have already contacted support about this issue.,Billing,Chat
+TKT-0040,I need to switch from annual billing to a monthly payment plan. Please share the next steps and an estimated resolution time.,Billing,Helpdesk
+TKT-0041,The payment failed although my credit card has sufficient funds. This is my first request for help.,Billing,Email
+TKT-0042,The payment failed although my credit card has sufficient funds. The issue happened again this morning.,Billing,Web form
+TKT-0043,The payment failed although my credit card has sufficient funds. I have already contacted support about this issue.,Billing,Chat
+TKT-0044,The payment failed although my credit card has sufficient funds. Please share the next steps and an estimated resolution time.,Billing,Helpdesk
+TKT-0045,How do I redeem the voucher and receive the advertised discount? This is my first request for help.,Billing,Email
+TKT-0046,How do I redeem the voucher and receive the advertised discount? The issue happened again this morning.,Billing,Web form
+TKT-0047,How do I redeem the voucher and receive the advertised discount? I have already contacted support about this issue.,Billing,Chat
+TKT-0048,How do I redeem the voucher and receive the advertised discount? Please share the next steps and an estimated resolution time.,Billing,Helpdesk
+TKT-0049,The application crashes when I try to open the analytics dashboard. This is my first request for help.,Technical,Email
+TKT-0050,The application crashes when I try to open the analytics dashboard. The issue happened again this morning.,Technical,Web form
+TKT-0051,The application crashes when I try to open the analytics dashboard. I have already contacted support about this issue.,Technical,Chat
+TKT-0052,The application crashes when I try to open the analytics dashboard. Please share the next steps and an estimated resolution time.,Technical,Helpdesk
+TKT-0053,My internet connection drops every few minutes during a video call. This is my first request for help.,Technical,Email
+TKT-0054,My internet connection drops every few minutes during a video call. The issue happened again this morning.,Technical,Web form
+TKT-0055,My internet connection drops every few minutes during a video call. I have already contacted support about this issue.,Technical,Chat
+TKT-0056,My internet connection drops every few minutes during a video call. Please share the next steps and an estimated resolution time.,Technical,Helpdesk
+TKT-0057,The latest software update causes an error when exporting reports. This is my first request for help.,Technical,Email
+TKT-0058,The latest software update causes an error when exporting reports. The issue happened again this morning.,Technical,Web form
+TKT-0059,The latest software update causes an error when exporting reports. I have already contacted support about this issue.,Technical,Chat
+TKT-0060,The latest software update causes an error when exporting reports. Please share the next steps and an estimated resolution time.,Technical,Helpdesk
+TKT-0061,I cannot connect the printer to the office wireless network. This is my first request for help.,Technical,Email
+TKT-0062,I cannot connect the printer to the office wireless network. The issue happened again this morning.,Technical,Web form
+TKT-0063,I cannot connect the printer to the office wireless network. I have already contacted support about this issue.,Technical,Chat
+TKT-0064,I cannot connect the printer to the office wireless network. Please share the next steps and an estimated resolution time.,Technical,Helpdesk
+TKT-0065,The mobile app freezes whenever I upload a large attachment. This is my first request for help.,Technical,Email
+TKT-0066,The mobile app freezes whenever I upload a large attachment. The issue happened again this morning.,Technical,Web form
+TKT-0067,The mobile app freezes whenever I upload a large attachment. I have already contacted support about this issue.,Technical,Chat
+TKT-0068,The mobile app freezes whenever I upload a large attachment. Please share the next steps and an estimated resolution time.,Technical,Helpdesk
+TKT-0069,The server returns a timeout error when loading the project page. This is my first request for help.,Technical,Email
+TKT-0070,The server returns a timeout error when loading the project page. The issue happened again this morning.,Technical,Web form
+TKT-0071,The server returns a timeout error when loading the project page. I have already contacted support about this issue.,Technical,Chat
+TKT-0072,The server returns a timeout error when loading the project page. Please share the next steps and an estimated resolution time.,Technical,Helpdesk
+TKT-0073,Audio does not work in the online meeting after the recent update. This is my first request for help.,Technical,Email
+TKT-0074,Audio does not work in the online meeting after the recent update. The issue happened again this morning.,Technical,Web form
+TKT-0075,Audio does not work in the online meeting after the recent update. I have already contacted support about this issue.,Technical,Chat
+TKT-0076,Audio does not work in the online meeting after the recent update. Please share the next steps and an estimated resolution time.,Technical,Helpdesk
+TKT-0077,The dashboard charts display a blank screen instead of the data. This is my first request for help.,Technical,Email
+TKT-0078,The dashboard charts display a blank screen instead of the data. The issue happened again this morning.,Technical,Web form
+TKT-0079,The dashboard charts display a blank screen instead of the data. I have already contacted support about this issue.,Technical,Chat
+TKT-0080,The dashboard charts display a blank screen instead of the data. Please share the next steps and an estimated resolution time.,Technical,Helpdesk
+TKT-0081,The API connection fails with a database synchronization error. This is my first request for help.,Technical,Email
+TKT-0082,The API connection fails with a database synchronization error. The issue happened again this morning.,Technical,Web form
+TKT-0083,The API connection fails with a database synchronization error. I have already contacted support about this issue.,Technical,Chat
+TKT-0084,The API connection fails with a database synchronization error. Please share the next steps and an estimated resolution time.,Technical,Helpdesk
+TKT-0085,The installation stops with a missing package error on my computer. This is my first request for help.,Technical,Email
+TKT-0086,The installation stops with a missing package error on my computer. The issue happened again this morning.,Technical,Web form
+TKT-0087,The installation stops with a missing package error on my computer. I have already contacted support about this issue.,Technical,Chat
+TKT-0088,The installation stops with a missing package error on my computer. Please share the next steps and an estimated resolution time.,Technical,Helpdesk
+TKT-0089,My device overheats and restarts while running the simulation. This is my first request for help.,Technical,Email
+TKT-0090,My device overheats and restarts while running the simulation. The issue happened again this morning.,Technical,Web form
+TKT-0091,My device overheats and restarts while running the simulation. I have already contacted support about this issue.,Technical,Chat
+TKT-0092,My device overheats and restarts while running the simulation. Please share the next steps and an estimated resolution time.,Technical,Helpdesk
+TKT-0093,The search function returns an error even when a document exists. This is my first request for help.,Technical,Email
+TKT-0094,The search function returns an error even when a document exists. The issue happened again this morning.,Technical,Web form
+TKT-0095,The search function returns an error even when a document exists. I have already contacted support about this issue.,Technical,Chat
+TKT-0096,The search function returns an error even when a document exists. Please share the next steps and an estimated resolution time.,Technical,Helpdesk
+TKT-0097,My parcel has not arrived and the tracking status has not changed. This is my first request for help.,Delivery,Email
+TKT-0098,My parcel has not arrived and the tracking status has not changed. The issue happened again this morning.,Delivery,Web form
+TKT-0099,My parcel has not arrived and the tracking status has not changed. I have already contacted support about this issue.,Delivery,Chat
+TKT-0100,My parcel has not arrived and the tracking status has not changed. Please share the next steps and an estimated resolution time.,Delivery,Helpdesk
+TKT-0101,The courier delivered my package to the wrong street address. This is my first request for help.,Delivery,Email
+TKT-0102,The courier delivered my package to the wrong street address. The issue happened again this morning.,Delivery,Web form
+TKT-0103,The courier delivered my package to the wrong street address. I have already contacted support about this issue.,Delivery,Chat
+TKT-0104,The courier delivered my package to the wrong street address. Please share the next steps and an estimated resolution time.,Delivery,Helpdesk
+TKT-0105,I received a damaged box and the product inside was broken. This is my first request for help.,Delivery,Email
+TKT-0106,I received a damaged box and the product inside was broken. The issue happened again this morning.,Delivery,Web form
+TKT-0107,I received a damaged box and the product inside was broken. I have already contacted support about this issue.,Delivery,Chat
+TKT-0108,I received a damaged box and the product inside was broken. Please share the next steps and an estimated resolution time.,Delivery,Helpdesk
+TKT-0109,Please change the shipping address before the order is dispatched. This is my first request for help.,Delivery,Email
+TKT-0110,Please change the shipping address before the order is dispatched. The issue happened again this morning.,Delivery,Web form
+TKT-0111,Please change the shipping address before the order is dispatched. I have already contacted support about this issue.,Delivery,Chat
+TKT-0112,Please change the shipping address before the order is dispatched. Please share the next steps and an estimated resolution time.,Delivery,Helpdesk
+TKT-0113,The tracking number does not show any delivery information. This is my first request for help.,Delivery,Email
+TKT-0114,The tracking number does not show any delivery information. The issue happened again this morning.,Delivery,Web form
+TKT-0115,The tracking number does not show any delivery information. I have already contacted support about this issue.,Delivery,Chat
+TKT-0116,The tracking number does not show any delivery information. Please share the next steps and an estimated resolution time.,Delivery,Helpdesk
+TKT-0117,I need to arrange a pickup for the returned item. This is my first request for help.,Delivery,Email
+TKT-0118,I need to arrange a pickup for the returned item. The issue happened again this morning.,Delivery,Web form
+TKT-0119,I need to arrange a pickup for the returned item. I have already contacted support about this issue.,Delivery,Chat
+TKT-0120,I need to arrange a pickup for the returned item. Please share the next steps and an estimated resolution time.,Delivery,Helpdesk
+TKT-0121,The order arrived with one item missing from the parcel. This is my first request for help.,Delivery,Email
+TKT-0122,The order arrived with one item missing from the parcel. The issue happened again this morning.,Delivery,Web form
+TKT-0123,The order arrived with one item missing from the parcel. I have already contacted support about this issue.,Delivery,Chat
+TKT-0124,The order arrived with one item missing from the parcel. Please share the next steps and an estimated resolution time.,Delivery,Helpdesk
+TKT-0125,Can the courier deliver the package on Saturday afternoon? This is my first request for help.,Delivery,Email
+TKT-0126,Can the courier deliver the package on Saturday afternoon? The issue happened again this morning.,Delivery,Web form
+TKT-0127,Can the courier deliver the package on Saturday afternoon? I have already contacted support about this issue.,Delivery,Chat
+TKT-0128,Can the courier deliver the package on Saturday afternoon? Please share the next steps and an estimated resolution time.,Delivery,Helpdesk
+TKT-0129,My shipment is delayed at the sorting warehouse. This is my first request for help.,Delivery,Email
+TKT-0130,My shipment is delayed at the sorting warehouse. The issue happened again this morning.,Delivery,Web form
+TKT-0131,My shipment is delayed at the sorting warehouse. I have already contacted support about this issue.,Delivery,Chat
+TKT-0132,My shipment is delayed at the sorting warehouse. Please share the next steps and an estimated resolution time.,Delivery,Helpdesk
+TKT-0133,The delivery driver could not find the building entrance. This is my first request for help.,Delivery,Email
+TKT-0134,The delivery driver could not find the building entrance. The issue happened again this morning.,Delivery,Web form
+TKT-0135,The delivery driver could not find the building entrance. I have already contacted support about this issue.,Delivery,Chat
+TKT-0136,The delivery driver could not find the building entrance. Please share the next steps and an estimated resolution time.,Delivery,Helpdesk
+TKT-0137,I received the wrong product and need a replacement shipment. This is my first request for help.,Delivery,Email
+TKT-0138,I received the wrong product and need a replacement shipment. The issue happened again this morning.,Delivery,Web form
+TKT-0139,I received the wrong product and need a replacement shipment. I have already contacted support about this issue.,Delivery,Chat
+TKT-0140,I received the wrong product and need a replacement shipment. Please share the next steps and an estimated resolution time.,Delivery,Helpdesk
+TKT-0141,Please combine the two orders into a single parcel delivery. This is my first request for help.,Delivery,Email
+TKT-0142,Please combine the two orders into a single parcel delivery. The issue happened again this morning.,Delivery,Web form
+TKT-0143,Please combine the two orders into a single parcel delivery. I have already contacted support about this issue.,Delivery,Chat
+TKT-0144,Please combine the two orders into a single parcel delivery. Please share the next steps and an estimated resolution time.,Delivery,Helpdesk
+TKT-0145,I forgot my password and the reset link has expired. This is my first request for help.,Account,Email
+TKT-0146,I forgot my password and the reset link has expired. The issue happened again this morning.,Account,Web form
+TKT-0147,I forgot my password and the reset link has expired. I have already contacted support about this issue.,Account,Chat
+TKT-0148,I forgot my password and the reset link has expired. Please share the next steps and an estimated resolution time.,Account,Helpdesk
+TKT-0149,I need to update the email address registered to my account. This is my first request for help.,Account,Email
+TKT-0150,I need to update the email address registered to my account. The issue happened again this morning.,Account,Web form
+TKT-0151,I need to update the email address registered to my account. I have already contacted support about this issue.,Account,Chat
+TKT-0152,I need to update the email address registered to my account. Please share the next steps and an estimated resolution time.,Account,Helpdesk
+TKT-0153,The two factor authentication code does not arrive on my phone. This is my first request for help.,Account,Email
+TKT-0154,The two factor authentication code does not arrive on my phone. The issue happened again this morning.,Account,Web form
+TKT-0155,The two factor authentication code does not arrive on my phone. I have already contacted support about this issue.,Account,Chat
+TKT-0156,The two factor authentication code does not arrive on my phone. Please share the next steps and an estimated resolution time.,Account,Helpdesk
+TKT-0157,Please help me recover access to my locked user profile. This is my first request for help.,Account,Email
+TKT-0158,Please help me recover access to my locked user profile. The issue happened again this morning.,Account,Web form
+TKT-0159,Please help me recover access to my locked user profile. I have already contacted support about this issue.,Account,Chat
+TKT-0160,Please help me recover access to my locked user profile. Please share the next steps and an estimated resolution time.,Account,Helpdesk
+TKT-0161,I want to permanently delete my account and personal information. This is my first request for help.,Account,Email
+TKT-0162,I want to permanently delete my account and personal information. The issue happened again this morning.,Account,Web form
+TKT-0163,I want to permanently delete my account and personal information. I have already contacted support about this issue.,Account,Chat
+TKT-0164,I want to permanently delete my account and personal information. Please share the next steps and an estimated resolution time.,Account,Helpdesk
+TKT-0165,I cannot sign in because the username is not recognized. This is my first request for help.,Account,Email
+TKT-0166,I cannot sign in because the username is not recognized. The issue happened again this morning.,Account,Web form
+TKT-0167,I cannot sign in because the username is not recognized. I have already contacted support about this issue.,Account,Chat
+TKT-0168,I cannot sign in because the username is not recognized. Please share the next steps and an estimated resolution time.,Account,Helpdesk
+TKT-0169,How do I add a new team member and assign account permissions? This is my first request for help.,Account,Email
+TKT-0170,How do I add a new team member and assign account permissions? The issue happened again this morning.,Account,Web form
+TKT-0171,How do I add a new team member and assign account permissions? I have already contacted support about this issue.,Account,Chat
+TKT-0172,How do I add a new team member and assign account permissions? Please share the next steps and an estimated resolution time.,Account,Helpdesk
+TKT-0173,Please change the display name shown on my user profile. This is my first request for help.,Account,Email
+TKT-0174,Please change the display name shown on my user profile. The issue happened again this morning.,Account,Web form
+TKT-0175,Please change the display name shown on my user profile. I have already contacted support about this issue.,Account,Chat
+TKT-0176,Please change the display name shown on my user profile. Please share the next steps and an estimated resolution time.,Account,Helpdesk
+TKT-0177,I received an unfamiliar login notification on my account. This is my first request for help.,Account,Email
+TKT-0178,I received an unfamiliar login notification on my account. The issue happened again this morning.,Account,Web form
+TKT-0179,I received an unfamiliar login notification on my account. I have already contacted support about this issue.,Account,Chat
+TKT-0180,I received an unfamiliar login notification on my account. Please share the next steps and an estimated resolution time.,Account,Helpdesk
+TKT-0181,The verification email never arrived after I registered. This is my first request for help.,Account,Email
+TKT-0182,The verification email never arrived after I registered. The issue happened again this morning.,Account,Web form
+TKT-0183,The verification email never arrived after I registered. I have already contacted support about this issue.,Account,Chat
+TKT-0184,The verification email never arrived after I registered. Please share the next steps and an estimated resolution time.,Account,Helpdesk
+TKT-0185,I need to transfer ownership of the workspace to another administrator. This is my first request for help.,Account,Email
+TKT-0186,I need to transfer ownership of the workspace to another administrator. The issue happened again this morning.,Account,Web form
+TKT-0187,I need to transfer ownership of the workspace to another administrator. I have already contacted support about this issue.,Account,Chat
+TKT-0188,I need to transfer ownership of the workspace to another administrator. Please share the next steps and an estimated resolution time.,Account,Helpdesk
+TKT-0189,Please remove the former staff member from our account access list. This is my first request for help.,Account,Email
+TKT-0190,Please remove the former staff member from our account access list. The issue happened again this morning.,Account,Web form
+TKT-0191,Please remove the former staff member from our account access list. I have already contacted support about this issue.,Account,Chat
+TKT-0192,Please remove the former staff member from our account access list. Please share the next steps and an estimated resolution time.,Account,Helpdesk
